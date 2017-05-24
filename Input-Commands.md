@@ -39,12 +39,18 @@ interactions.
 box length. 
 
 9. **`GO_MODEL`** - Introduces section with parameters for the Go model.  The following subcommands are available:
+
 a. **`HARDCORE radius`** - Set the hard core radius (r HC above) in Å.
+
 b. **`NATIVE_CUTOFF distance`** - Set the cutoff distance for determining native contacts
 in the Go model.
+
 c. **`EXPONENTS m n`** - Set the exponents m and n in the Go model.
+
 d. **`WELLDEPTH energy`** - Set the well depth ε of the Go model.
+
 e. **`NATIVE_STATE filename`** - Gives a PDB file with the native state.
+
 The section must be terminated with **`END`**.  An example section is as follows:
 >       GO_MODEL
 >               HARDCORE 1.7
