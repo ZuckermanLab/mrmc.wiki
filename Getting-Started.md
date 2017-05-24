@@ -29,3 +29,17 @@ Running the code -
 `mrmc input-file.txt >output-file.txt`
 
 
+#Minimal Pre-requisites for running the code - 
+
+1. Python - https://www.python.org/downloads/ (numpy should be installed along with this)
+2. Some Python modules - 
+   a. ParmED - https://github.com/ParmEd/ParmEd/releases
+   b. networkx - https://networkx.github.io/documentation/development/install.html
+  
+3. Open babel - https://openbabel.org/docs/dev/Installation/install.html#linux
+4. Amber Tools -http://ambermd.org/#AmberTools
+
+ 
+
+
+
