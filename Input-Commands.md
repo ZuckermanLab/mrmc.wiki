@@ -108,13 +108,16 @@ tory.
 format).
 >    TRAJ DCD dcd/trpcage-go-only-1.3.dcd
 
-19. **`DOCKPREP distance angle bond_angle`** - Prepare for docking by centering the ligand on the
-all-atom region and giving it a random translation,
-rotation, and bond rotation.
+19. **`SETLIGANDCOM x y z`** - Move the ligand so that its center of mass has the given coordinates.  
+  
+20. **`DOCKPREP distance angle bond_angle`** - Prepare for docking by centering the ligand on the
+all-atom region and giving it a random translation, rotation, and bond rotation.
 
-20. **`ENERGY`** - Compute and output the energy and its terms.
+21. **`ENERGY`** - Compute and output the energy and its terms.
 
-21. **`RUN steps or MC steps`** - Run Monte Carlo for the designated number of trial
+22. **`ENERGY LIGAND`** - Compute and output the internal energy of the ligand, the interaction energy of the ligand with the rest of the protein, and their component terms.
+
+23. **`RUN steps or MC steps`** - Run Monte Carlo for the designated number of trial
 moves.
 >    RUN 100000000
 
