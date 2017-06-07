@@ -5,7 +5,10 @@ A mixed-resolution potential is used for the simulations, in which majority of t
  		 
 -U = U<sub>CG</sub> + U<sub>AA</sub> + U<sub>CG/AA</sub> + U<sub>SEDDD</sub>
 <br>
-  Here -  U<sub>CG</sub> = U<sub>bb</sub> + U<sub>Go</sub>
+
+Here - 
+
+![U_equation](http://i65.tinypic.com/209hzr8.png)
 
 **U<sub>AA</sub>** The all-atom potential U<sub>AA</sub> is the potential energy of the all-atom region, according to the AMBER 99SB force field. 
 
