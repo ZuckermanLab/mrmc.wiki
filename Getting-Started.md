@@ -3,6 +3,9 @@
 Currently the download is freely available at - 
 https://github.com/ZuckermanLab/mrmc.git
 
+One can freely download the zip file from the above site or clone it by using the following command on terminal - 
+`git clone https://github.com/ZuckermanLab/mrmc.git`
+
 The installation procedure is quite simple, after downloading the mrmc code from the above site, extract it into a desired directory.
 
 The code may be compiled using the compile script that is provided. To produce a plain, optimized version
