@@ -24,5 +24,8 @@ Here -
 The ligands have to be all-atom. Their topologies are defined in the definitions file. Scripts for pro-
 ducing these can be found in the ”par-scripts” directory. Ligands are parameterized with the antechamber tool using the GAFF force field.
 
-In order to incorporate solvation effects in a computationally efficient manner, the electrostatic term of the AMBER 99SB was modified to use a solvent-exposure dependent 
+In order to incorporate solvation effects in a computationally efficient manner, the electrostatic term of the AMBER 99SB was modified to use a solvent-exposure dependent distance dependent dielectric originally developed by Garden and Zhorov [Garden2010]. 
+
+
+
 
