@@ -42,7 +42,24 @@ Running the code -
 3. Open babel - https://openbabel.org/docs/dev/Installation/install.html#linux
 4. Amber Tools -http://ambermd.org/#AmberTools
 
- 
+ After installing the above packages, mrmc should run fine but if you still have any problems then feel free to notify us.
 
+## Using the input : 
+
+One can run the input file (example-go-input.txt) given along side the code by typing the following into the terminal and save its output to another file-
+
+`./mrmc example-go-input.txt > output-file`
+ 
+For this please copy executable mrmc generated to the directory containing the input file or otherwise give the path accordingly.
+
+The input commands are explained in another section names - "Input Commands"
+
+For Ligand parameterization, one will need the sdf / sdf&pdb file of the ligand that can be obtained from the various databanks provided online.
+Then use the file setup-no-pdb(if you don't have the pdb of the crystal structure) or setup-all-pdb (when you have one), and parameterize.it to generate the topology files.
+
+`./setup-no-pdb OHT` <br>
+`./parameterize.it OHT`
+
+Assuming drug name 'OHT'
 
 
